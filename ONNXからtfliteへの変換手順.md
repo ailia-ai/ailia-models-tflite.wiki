@@ -4,7 +4,7 @@ ailia-modelsのONNXからtflite (float)への変換と、tflite (int8)への量�
 
 # 使用するツールキット
 
-- onnx2tf(https://github.com/PINTO0309/onnx2tf)
+- onnx2tf (https://github.com/PINTO0309/onnx2tf)
 
 # 作業手順
 
