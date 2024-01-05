@@ -19,15 +19,11 @@ ailia-modelsのONNXからtflite (float)への変換と、tflite (int8)への量�
 AIモデルの推論には、適切な前処理と後処理が必要なので、ailia-modelsを参考に、前処理と後処理を書く必要があります。
 サンプルの最終目的は、モデルをリポジトリに登録することです。
 
-登録するためにやらないといけないことは下記です。
+モデルをリポジトリに登録するためにやらないといけないことは下記です。
 ・tflite (float)への変換
 ・tflite (int8)への変換
 ・推論用のPythonスクリプトの作成
 ・READMEの作成
-
-onnx版のposeresnetのサンプルをコピーしてきて、推論部分を、ailiaからtensorflowに置き換えるのが、一番、楽だと思います。tensorflowの使い方は、ailia-models-tfliteの既存コードを確認するといいと思います。
-
-poseresnetの前処理のyoloはこのリポジトリにある変換済みのモデルを使ってください。変換は骨格推定モデルだけで問題ありません。
 
 # 関連情報
 
