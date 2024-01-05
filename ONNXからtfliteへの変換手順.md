@@ -5,7 +5,7 @@ ailia-modelsのONNXからtflite (float)への変換と、tflite (int8)への量�
 # 使用するツールキット
 
 - onnxからpbおよびtflite (float)への変換：onnx2tf (https://github.com/PINTO0309/onnx2tf)
-- pbからtflite (int8)への変換 : toco（Google公式ツール）
+- pbからtflite (int8)への変換 : TFLiteConverter（Google公式ツール）
 
 # 作業手順
 
