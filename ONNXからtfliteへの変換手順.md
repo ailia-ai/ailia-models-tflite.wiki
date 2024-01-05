@@ -17,8 +17,7 @@ ailia-modelsのONNXからtflite (float)への変換と、tflite (int8)への量�
 5. サンプルのint8対応
 
 AIモデルの推論には、適切な前処理と後処理が必要なので、ailia-modelsを参考に、前処理と後処理を書く必要があります。
-サンプルの最終目的は、下記のように、モデルをリポジトリに登録することです。
-https://github.com/axinc-ai/ailia-models-tflite/tree/main/object_detection/yolov3-tiny
+サンプルの最終目的は、モデルをリポジトリに登録することです。
 
 登録するためにやらないといけないことは下記です。
 ・tflite (float)への変換
