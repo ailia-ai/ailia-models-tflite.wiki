@@ -12,7 +12,7 @@ ailia-modelsのONNXからtflite (float)への変換と、tflite (int8)への量�
 全体の作業手順は下記となります。
 
 1. onnx (float)をtflite (float)に変換 (onnx -> onnx2tf -> keras saved model -> tflite float)
-2. onnx版のailia-modelsのサンプルをコピペしてサンプル作成（poseresnetの場合は https://github.com/axinc-ai/ailia-models/tree/master/pose_estimation/pose_resnet）
+2. onnx版のailia-modelsのサンプルをコピペしてサンプル作成
 4. TFLiteConverterで量子化してtflite (int8)を作成 (keras saved model -> tflite int8)
 5. サンプルのint8対応
 
